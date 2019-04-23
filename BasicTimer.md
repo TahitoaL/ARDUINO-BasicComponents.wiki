@@ -11,7 +11,7 @@ new BasicTimer(BasicDuration const& duration);
 
 ## Methods
 
-Initializes the timer
+Initialize the timer
 ```C++
 void init();
 ```
