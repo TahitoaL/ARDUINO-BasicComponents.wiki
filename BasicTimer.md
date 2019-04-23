@@ -1,5 +1,3 @@
-# BasicTimer
-
 Acts like a timer.
 
 ## Constructor
